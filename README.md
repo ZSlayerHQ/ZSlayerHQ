@@ -1,13 +1,12 @@
-# Hi, I'm Ben 👋
+# Hi 👋
 
 **AI Engineer · Agentic Systems · Full-Stack**
-Essex, UK · Building production AI products with Claude.
+Building production AI products with Claude.
 
 ---
 
 I ship multi-agent systems, custom Model Context Protocol servers, and full-stack AI products to real users — not prototypes. I move fluently between **TypeScript, Rust, Python and C#/.NET**, and I'm equally at home rebuilding a corporate network, writing a BepInEx plugin, or wiring up a 16-agent business platform.
 
-By day: IT engineering and AI enablement at a 1,000-person enterprise.
 By night: shipping the agent infrastructure I wish existed.
 
 ---
@@ -15,8 +14,6 @@ By night: shipping the agent infrastructure I wish existed.
 ### 🚀 Selected work
 
 > Most of my AI work is in private repositories — production code for clients and live communities. *Source and walkthroughs available on request.*
-
-**🧠 LiftAI** *(private)* — A 16-agent AI business management platform for UK lift-services companies, with a custom MCP server for verification, architecture queries and compliance auditing. TypeScript · Next.js · Drizzle · MCP.
 
 **⚡ Synapse** *(private)* — A real-time multi-agent coordination platform for Claude Code. WebSocket message bus + an MCP Channel server that pushes messages directly into running Claude conversations. File locking, activity feeds, auto-checkpoints, and a Discord-style dashboard so multi-bot dev doesn't end in tears.
 
@@ -60,7 +57,6 @@ Tooling         Claude Code (heavy) · GitHub · Cursor · BepInEx · Microsoft 
 - Multi-agent coordination patterns that actually scale past 3 bots
 - MCP server design for vertical AI products
 - Local-first AI (Tauri + Rust) — bringing the agent loop to the desktop without leaking the workload to the cloud
-- Helping a 1,000-person enterprise figure out what *useful* AI adoption looks like
 
 ---
 
@@ -69,6 +65,6 @@ Tooling         Claude Code (heavy) · GitHub · Cursor · BepInEx · Microsoft 
 - 🌐 [zslayerhq.com](https://zslayerhq.com) · [cortana.zslayerhq.com](https://cortana.zslayerhq.com)
 - ✉️ business@zslayerhq.com
 - 💬 ZSlayer HQ Discord — 19,000+ members
-- ▶️ [YouTube — ZSlayerHQ](https://youtube.com/@ZSlayerHQ)
+- ▶️ [YouTube — ZSlayerHQ](https://www.youtube.com/channel/UCQ9qCY84_u6mnmp7Og1JeDw)
 
 > *Source for private projects, architecture diagrams, and live walkthroughs — happy to share with hiring teams on request.*
